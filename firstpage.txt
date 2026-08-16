@@ -1,0 +1,24 @@
+Week 1
+
+Backend skeleton:
+
+Flask routes
+MySQL schema
+upload syllabus PDF
+extract topics
+basic auth
+Week 2
+
+Frontend:
+
+scroll feed
+cards
+watch tracking
+interaction buttons
+Week 3
+
+Recommendation logic:
+
+scoring system
+adaptive feed percentages
+analytics dashboard maybe

@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  overflow: hidden;
+}
+
+.app{
+  min-height: 100vh;
+  background: linear-gradient( 135deg,
+    #000000,
+    #1b1b2f,
+    #16213e);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.glasscard {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 340px;
+  min-height: 420px;
+  padding: 28px;
+
+  border-radius: 25px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+
+  color: white;
+}
+
+.glasscard h1 {
+  margin: 0 0 16px;
+  font-size: 2rem;
+}
+
+.glasscard p {
+  margin: 0;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.card-track {
+  margin: 0 auto;
+  height: 100vh;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+
+  padding: 40px;
+  scrollbar-width: none;
+}
+
+.card-track::-webkit-scrollbar {
+  display: none;
+}
+
+.glasscard {
+ 
+  scroll-snap-align: center;
+}
+
+.card-track {
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: auto;
+}
+
